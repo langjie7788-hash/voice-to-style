@@ -90,6 +90,11 @@ python -m unittest discover -s tests -v
 
 ---
 
+## Author & Companion Skill
+
+- **Author**: Will (X / Twitter: [@WillDiary95](https://x.com/WillDiary95))
+- **Companion Skill**: [`samepage`](https://github.com/langjie7788-hash/samepage) — Keep any coding/desktop Agent on the same page across new chats using 3 plain Markdown files.
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) © 2026 Will (@WillDiary95)

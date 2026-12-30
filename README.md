@@ -126,6 +126,11 @@ voice-to-style/
 
 ---
 
+## 作者与配套开源
+
+- **作者**：Will（X / Twitter：[@WillDiary95](https://x.com/WillDiary95)）
+- **配套开源 Skill**：[`samepage`](https://github.com/langjie7788-hash/samepage) — 用 3 个本地 Markdown 文件让 AI 跨新对话不失忆；一个管项目进度同步，一个管个人表达风格沉淀。
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) © 2026 Will (@WillDiary95)
